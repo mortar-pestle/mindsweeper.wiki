@@ -9,12 +9,12 @@ Carlos Castro
 
 
 Ian McClerin
-[GitHub](https://github.com/dejaviewdujour)   [Company](https://nonquixote.com)   [Vimeo](https://vimeo.com/nonquixote)
-Professional Filmmaker with 10+ years experience and CEO of San Francisco based production company. Familiar with:
-* Unity
-* JavaScript
-* C#
+
+[GitHub](https://github.com/dejaviewdujour)   [Company](https://nonquixote.com)   [LinkedIn]
+(https://www.linkedin.com/in/ian-mcclerin-a0827737/)
+
+Professional Filmmaker with 10+ years experience and CEO of San Francisco based production company.
 
 Yuma Sumi
-[GitHub](https://github.com/y-yeah)   [Twitter](https://twitter.com/yumayeah)   [LinkedIn](https://linkedin.com/yumasumi)
+[GitHub](https://github.com/y-yeah)   [Twitter](https://twitter.com/yumayeah)   [LinkedIn](https://www.linkedin.com/in/yuma-sumi-15b8129a/)
 Professional ballet dancer with an international career aiming to become an entrepreneur to create a support system for athletes and artists using technology.
