@@ -39,3 +39,5 @@ Here are some resources explaining what's going on:
 **[How did this happen?](https://github.com/mortar-pestle/mindsweeper/wiki/How-did-this-happen%3F)**
 
 **[How do I improve my Facebook security?](https://github.com/mortar-pestle/mindsweeper/wiki/How-can-I-protect-my-privacy-online%3F)**
+
+**[Who created this?](https://github.com/mortar-pestle/mindsweeper/wiki/About-Us)**
