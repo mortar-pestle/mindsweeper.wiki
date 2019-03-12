@@ -9,7 +9,7 @@ Before we can use the app, you will need to personally download your Facebook da
 * Make sure to use a virus/malware free laptop. Run a virus scan and clean before you use this app.
 
 
-## How to download your Facebook info
+## How to download your Facebook data
 
 You will need:
 * Your Facebook account
