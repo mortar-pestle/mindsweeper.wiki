@@ -37,3 +37,5 @@ Here are some resources explaining what's going on:
 **[What are these files?](https://github.com/mortar-pestle/mindsweeper/wiki/What-are-these-files%3F)**
 
 **[How did this happen?](https://github.com/mortar-pestle/mindsweeper/wiki/How-did-this-happen%3F)**
+
+**[How do I improve my Facebook security](https://github.com/mortar-pestle/mindsweeper/wiki/How-can-I-protect-my-privacy-online%3F)**
