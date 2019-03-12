@@ -20,9 +20,9 @@ Before opening the app on your device, proceed with the following steps in advan
 1. Select “Your Facebook information” from the options on the left pane.
 1. Select “Download Your Information”.
 1. Make sure you select “New File”, and the followings:
-1. Date Range: all of your data
-1. Format: JSON
-1. Quality of media: Medium (choose Low if you would like your information faster)
+   * Date Range: all of your data
+   * Format: JSON
+   * Quality of media: Medium (choose Low if you would like your information faster)
 1. Select the “Create File” button.
 1. In a few minutes, you will receive a notification on Facebook that it is ready to download a zip folder.
 1. Select the “Download” button to download the folder to your device.
