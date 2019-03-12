@@ -15,6 +15,6 @@ Professional ballet dancer with an international career aiming to become an entr
 **[GitHub](https://github.com/y-yeah)   [Twitter](https://twitter.com/yumayeah)   [LinkedIn](https://www.linkedin.com/in/yuma-sumi-15b8129a/)**
 
 ## Toshiya Sasaki
-Systems engineer in a systems integrator with 10+ years experience using Application Framework(Spring framework, SAStruts).
+Systems engineer in a systems integrator with 10+ years experience using Application Framework (Spring framework, SAStruts).
 
 **[GitHub](https://github.com/toshyss)   [LinkedIn](https://www.linkedin.com/in/toshyss/)**
