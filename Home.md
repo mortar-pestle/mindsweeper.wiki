@@ -15,7 +15,7 @@ You will need:
 * Your Facebook account
 * Desktop PC or laptop
 
-[Open this link in a new tab and follow the instructions](https://github.com/mortar-pestle/mindsweeper/wiki/Download-your-Facebook-data)
+**[Open this link in a new tab and follow the instructions](https://github.com/mortar-pestle/mindsweeper/wiki/Download-your-Facebook-data)**
 
 This is a very valuable file so be sure to keep it safe!
 
