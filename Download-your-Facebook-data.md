@@ -1,5 +1,3 @@
-# How to download your Facebook Data
-
 Proceed with the following steps in advance:
 1. Go to Facebook and sign in.
 1. Select the down arrow tab beside the question mark in your dashboard, and click “Settings.”
