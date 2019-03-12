@@ -8,6 +8,31 @@ You will need to personally download your Facebook data. This can only be done b
 * Use a trusted network such as your secured home network. Consider the risk of using a public WiFi network.
 * Make sure to use a virus/malware free laptop. Run a virus scan and clean before you use this app.
 
+## How to download your Facebook info
+
+To use this application, you need to have:
+* Your Facebook account
+* Desktop PC or laptop
+
+Before opening the app on your device, proceed with the following steps in advance:
+1. Go to Facebook and sign in.
+1. Select the down arrow tab beside the question mark in your dashboard, and click “Settings.”
+1. Select “Your Facebook information” from the options on the left pane.
+1. Select “Download Your Information”.
+1. Make sure you select “New File”, and the followings:
+1. Date Range: all of your data
+1. Format: JSON
+1. Quality of media: Medium (choose Low if you would like your information faster)
+1. Select the “Create File” button.
+1. In a few minutes, you will receive a notification on Facebook that it is ready to download a zip folder.
+1. Select the “Download” button to download the folder to your device.
+1. Once you have downloaded the zip folder, unzip it.
+* If using MacOS, double click the file in Finder.
+* If using Windows, right click on it and select “Extract All” , and then follow the instructions.
+1.  Now that you have a new folder named “facebook-<YOUR_USERNAME>”. Remember the pathway to this file, you will need it when using Mindsweeper.
+1.  Congratulations! You have a very valuable file so keep it safe!
+
+
 ## When you are finished
 
 It is also important that you clean up information once you used this application. Do not leave the files that contain your personal information on your hard drive. Make sure to do the following:
