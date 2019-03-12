@@ -8,6 +8,8 @@ You will need to personally download your Facebook data. This can only be done b
 * Use a trusted network such as your secured home network. Consider the risk of using a public WiFi network.
 * Make sure to use a virus/malware free laptop. Run a virus scan and clean before you use this app.
 
+## When you are finished
+
 It is also important that you clean up information once you used this application. Do not leave the files that contain your personal information on your hard drive. Make sure to do the following:
 * Delete the downloaded zip file.
 * Delete the folder you extracted it to.
