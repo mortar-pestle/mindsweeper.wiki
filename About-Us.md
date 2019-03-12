@@ -1,11 +1,11 @@
-# Carlos Castro
-### **[GitHub](https://github.com/zero4994)   [Twitter](https://twitter.com/chuck_vc) [LinkedIn](https://www.linkedin.com/in/carlos-v-castro-ab650a142/)**
+## Carlos Castro
 3+ year experience in a software consultancy for financial institutions using technologies such as:
 * Java
 * Actionscript
 * JavaScript
 * Application Servers (Glassfish, Jboss, Weblogic)
 * Databases (Oracle, MSSQL)
+[GitHub](https://github.com/zero4994)   [Twitter](https://twitter.com/chuck_vc) [LinkedIn](https://www.linkedin.com/in/carlos-v-castro-ab650a142/)**
 
 
 Ian McClerin
