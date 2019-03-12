@@ -9,10 +9,7 @@ Carlos Castro
 
 
 Ian McClerin
-
-[GitHub](https://github.com/dejaviewdujour)   [Company](https://nonquixote.com)   [LinkedIn]
-(https://www.linkedin.com/in/ian-mcclerin-a0827737/)
-
+* [GitHub](https://github.com/dejaviewdujour)   [Company](https://nonquixote.com)   [LinkedIn](https://www.linkedin.com/in/ian-mcclerin-a0827737/)
 Professional Filmmaker with 10+ years experience and CEO of San Francisco based production company.
 
 Yuma Sumi
