@@ -27,8 +27,8 @@ Before opening the app on your device, proceed with the following steps in advan
 1. In a few minutes, you will receive a notification on Facebook that it is ready to download a zip folder.
 1. Select the “Download” button to download the folder to your device.
 1. Once you have downloaded the zip folder, unzip it.
-* If using MacOS, double click the file in Finder.
-* If using Windows, right click on it and select “Extract All” , and then follow the instructions.
+   * If using MacOS, double click the file in Finder.
+   * If using Windows, right click on it and select “Extract All” , and then follow the instructions.
 1.  Now that you have a new folder named “facebook-<YOUR_USERNAME>”. Remember the pathway to this file, you will need it when using Mindsweeper.
 1.  Congratulations! You have a very valuable file so keep it safe!
 
