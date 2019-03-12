@@ -1,4 +1,5 @@
 _The following is an excerpt from an article describing why this is happening_
+
 [The original article can be found here](https://www.popsci.com/advertisers-targeting-facebook-account-settings)
 
 # You wanna see something wild? Check out all the advertisers targeting you on Facebook.
@@ -20,7 +21,6 @@ Here’s an example Facebook offers: Imagine you’re a car dealer and you want 
 
 So, in this case, Facebook did not actually sell your data, which was one of Zuckerberg’s most common talking points during the recent Congressional testimony. However, bought-and-sold information is part of the equation.
 
-## Facebook
 As part of Facebook’s deal with these data providers—which it says it will end in the next six months—you can see when a targeted ad hits your stream as a result of one of these deals. You can dig your way to the “why am I seeing this?” option on every Facebook ad, and it will disclose which data provider put your personal info into the mix for that specific placement.
 
 ## How did that provider get my info?
