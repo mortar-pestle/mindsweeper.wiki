@@ -13,3 +13,8 @@ Professional Filmmaker with 10+ years experience and CEO of San Francisco based 
 Professional ballet dancer with an international career aiming to become an entrepreneur to create a support system for athletes and artists using technology.
 
 **[GitHub](https://github.com/y-yeah)   [Twitter](https://twitter.com/yumayeah)   [LinkedIn](https://www.linkedin.com/in/yuma-sumi-15b8129a/)**
+
+## Toshiya Sasaki
+System engineer in a systems integrator with 10+ years experience using Spring framework.
+
+**[GitHub](https://github.com/toshyss)   [LinkedIn](https://www.linkedin.com/in/toshyss/)**
