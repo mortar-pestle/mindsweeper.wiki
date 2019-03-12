@@ -1,5 +1,5 @@
-Carlos Castro
-[GitHub](https://github.com/zero4994)   [Twitter](https://twitter.com/chuck_vc)
+# Carlos Castro
+### **[GitHub](https://github.com/zero4994)   [Twitter](https://twitter.com/chuck_vc) [LinkedIn](https://www.linkedin.com/in/carlos-v-castro-ab650a142/)**
 3+ year experience in a software consultancy for financial institutions using technologies such as:
 * Java
 * Actionscript
@@ -9,7 +9,7 @@ Carlos Castro
 
 
 Ian McClerin
-* [GitHub](https://github.com/dejaviewdujour)   [Company](https://nonquixote.com)   [LinkedIn](https://www.linkedin.com/in/ian-mcclerin-a0827737/)
+[GitHub](https://github.com/dejaviewdujour)   [Company](https://nonquixote.com)   [LinkedIn](https://www.linkedin.com/in/ian-mcclerin-a0827737/)
 Professional Filmmaker with 10+ years experience and CEO of San Francisco based production company.
 
 Yuma Sumi
